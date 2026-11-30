@@ -6,7 +6,6 @@ This project demonstrates the local fine-tuning of a 7-Billion parameter Large L
 *   **Model:** Qwen-2.5-7B (4-bit quantized)
 *   **Fine-Tuning Framework:** Unsloth (QLoRA)
 *   **Dataset:** CIDAR (Culturally Relevant Instruction Dataset for Arabic)
-*   **Hardware:** ASUS Prime RTX 5060 Ti 16GB
 *   **Environment:** Python, PyTorch, Hugging Face Transformers
 
 ## 🚀 What this script does
