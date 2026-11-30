@@ -19,3 +19,9 @@ This project demonstrates the local fine-tuning of a 7-Billion parameter Large L
 The model successfully learned to answer Arabic prompts. For example:
 *   **Prompt:** "ما هي عاصمة المملكة العربية السعودية؟" (What is the capital of Saudi Arabia?)
 *   **Output:** "الرياض." (Riyadh)
+
+## 🖥️ The Web Application (Streamlit + LangChain)
+I also built a local web interface for this model. Users can upload an Arabic PDF, and the AI will read the document and answer questions based on its content (RAG Architecture).
+
+**Run the app locally:**
+`streamlit run app.py`
