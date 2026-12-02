@@ -32,3 +32,5 @@ After receiving feedback regarding Arabic RTL text extraction and embedding limi
 *   **Generation:** Switched to **Ollama (Qwen 2.5-14B)** running locally, combined with a strict Prompt Template to enforce concise, accurate Arabic answers without hallucinations.
 
 *Tested on a 10-page World Bank Economic Report in Arabic. The AI successfully extracted specific data points (e.g., "Arabic represents <1% of AI training data") perfectly.*
+
+<img width="1138" height="676" alt="Screenshot 2026-12-02 204620" src="https://github.com/user-attachments/assets/c1ac4cd7-1b0d-4277-a5fd-0379f1caa2fd" />
