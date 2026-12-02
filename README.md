@@ -24,3 +24,11 @@ I also built a local web interface for this model. Users can upload an Arabic PD
 
 **Run the app locally:**
 `streamlit run app.py`
+
+## 🚀 v2.0 Update (Based on Expert Feedback)
+After receiving feedback regarding Arabic RTL text extraction and embedding limitations, I completely upgraded the pipeline:
+*   **PDF Extraction:** Switched from `PyPDFLoader` to `PyMuPDFLoader` for flawless Arabic text formatting.
+*   **Embeddings:** Upgraded to `intfloat/multilingual-e5-base` for superior semantic search.
+*   **Generation:** Switched to **Ollama (Qwen 2.5-14B)** running locally, combined with a strict Prompt Template to enforce concise, accurate Arabic answers without hallucinations.
+
+*Tested on a 10-page World Bank Economic Report in Arabic. The AI successfully extracted specific data points (e.g., "Arabic represents <1% of AI training data") perfectly.*
